@@ -4,7 +4,7 @@ title: "Australian Government AI Policy and Frameworks"
 description: "Australian Government AI policy and guidance, including the National AI Plan, AI Safety Institute, DTA requirements, AI6 and VAISS."
 robots: "index, follow"
 keywords: "Australian AI policy, National AI Plan, AI Safety Institute, DTA AI policy, AI6 guidance, VAISS, AI governance Australia, mandatory AI requirements, Senate AI Committee"
-last-reviewed: "2026-10-19"
+last-reviewed: "2026-11-29"
 review-cycle: "quarterly"
 og_description: "Overview of Australian Government AI policy, guidance and institutional developments"
 og_type: "article"
@@ -59,11 +59,11 @@ National Cabinet met on 26 August 2026 and agreed that large data centres have m
 
 ---
 
-## Joint Select Committee on Artificial Intelligence (early advice 12 October 2026; report due 30 November 2026)
+## Joint Select Committee on Artificial Intelligence (final report tabled 24 November 2026)
 
 A bipartisan federal **Joint Select Committee on Artificial Intelligence** was appointed by resolution of the House of Representatives and the Senate on 20 August 2026, with government and Coalition backing. It is examining the adequacy of existing AI-related laws and regulatory frameworks — including copyright and intellectual property law, national security implications, data sovereignty, consumer protection, deepfakes and cyber security — and the rate and depth of AI adoption among Australian businesses, with a particular focus on small, medium and family businesses.
 
-Submissions closed on 14 September 2026. The committee is due to report by **30 November 2026**. It is a separate avenue of federal AI scrutiny from the Senate Select Committee on Adopting AI (whose government response is covered below) and the Senate's Artificial Intelligence and Data Centres inquiry (see [AI Data Centres and Compute Governance](ai-data-centres-compute-governance.md)).
+Submissions closed on 14 September 2026. The committee tabled its final report on **24 November 2026** (see below). It is a separate avenue of federal AI scrutiny from the Senate Select Committee on Adopting AI (whose government response is covered below) and the Senate's Artificial Intelligence and Data Centres inquiry (see [AI Data Centres and Compute Governance](ai-data-centres-compute-governance.md)).
 
 ### Early advice to the Prime Minister (12 October 2026)
 
@@ -81,11 +81,21 @@ The letter is advice, not law. It states a preference for **outcomes-based, risk
 **What this means for organisations using AI.** Nothing in the letter creates a new obligation today. The duties it proposes are directed at frontier developers, data centre operators and government. Whether the recommended risk-based framework will also set expectations for organisations that deploy AI is an open question: the letter scopes its safeguards to frontier developers, but recommendation 1(c) asks for a framework covering "the development and deployment of AI systems" with requirements including transparency, accountability, human oversight and ongoing monitoring. If that reach is confirmed in the November report or a bill, the practices already described in the [Guidance for AI Adoption](guidance-for-ai-adoption-ai6.md) are the natural fit. Data sovereignty requirements, if legislated, would most likely be felt by ordinary organisations through their vendors' hosting and terms, so recording where a vendor stores and processes data is a sensible step now (see the [AI Vendor Evaluation Checklist](../governance-templates/ai-vendor-evaluation-checklist.md)). The literacy, skills and procurement recommendations signal where government programs and purchasing preferences may go. For a consolidated view, see [Australian Standards for AI (proposed)](australian-standards-for-ai.md).
 
 !!! note "Source confidence"
-    The early-advice letter is published on the committee's Parliament of Australia page and was reported by [ABC News](https://www.abc.net.au/news/2026-10-13/ai-inquiry-independent-safety-watchdogs/107258612) and [Capital Brief](https://www.capitalbrief.com/briefing/parliaments-ai-committee-writes-to-albanese-with-urgent-call-for-ai-safeguards-0a44e52f-e25b-47e1-8fb0-dccd24594765/) on 13 October 2026. The summary above is taken from the letter itself. Reports that the letter was softened before release are contested and are not relied on here. The full report, with the committee's reasoning and evidence, is due by 30 November 2026 and may change the detail.
+    The early-advice letter is published on the committee's Parliament of Australia page and was reported by [ABC News](https://www.abc.net.au/news/2026-10-13/ai-inquiry-independent-safety-watchdogs/107258612) and [Capital Brief](https://www.capitalbrief.com/briefing/parliaments-ai-committee-writes-to-albanese-with-urgent-call-for-ai-safeguards-0a44e52f-e25b-47e1-8fb0-dccd24594765/) on 13 October 2026. The summary above is taken from the letter itself. Reports that the letter was softened before release are contested and are not relied on here. The full report, with the committee's reasoning and evidence, was tabled 24 November 2026 (see below) and may change the detail above.
 
     <!-- TODO: Add the stable aph.gov.au DocumentStore URL for the 12 October 2026 letter once confirmed by a human maintainer; direct fetch of aph.gov.au has been unreliable. -->
 
 (Sources: the committee's letter to the Prime Minister dated 12 October 2026; [Parliament of Australia](https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence); [Liberal Party of Australia](https://www.liberal.org.au/2026/08/20/establishment-of-a-joint-select-committee-on-artificial-intelligence); [SmartCompany](https://www.smartcompany.com.au/artificial-intelligence/parliamentary-committee-inquiry-small-business-artificial-intelligence/); [Clayton Utz](https://www.claytonutz.com/insights/2026/august/from-patchwork-to-playbook-the-joint-select-committee-on-ai-and-what-it-means-for-business); accessed 19 October 2026)
+
+### Final report tabled (24 November 2026)
+
+The committee tabled its final report, *Artificial Intelligence – the Australian way*, on **24 November 2026**, making **46 recommendations**. Reported themes are broadly consistent with the early-advice letter above: a risk-based mandatory framework for frontier AI developers (active risk monitoring, incident-reporting duties and independent evaluation/auditing), a data-centre licensing regime, a creator payment/licensing scheme for copyrighted material used in AI training, workforce protections, and a recommendation to establish a permanent **Parliamentary Joint Standing Committee on Artificial Intelligence**. Senator David Pocock lodged a dissenting report. Industry reaction has been mixed: screen-sector bodies gave a cautious welcome, while the Australian Recording Industry Association rejected the copyright recommendations.
+
+**This is medium-high confidence on the tabling date, recommendation count and broad themes** (corroborated across five independent news outlets, including ABC News), but **low confidence on the precise recommendation text, exact page count (sources disagree: 263 vs 271 pages) and the dissenting report's content** — no primary aph.gov.au document was fetched this cycle (WebFetch has now failed for nine consecutive research cycles). The recommendations are **not legislation or government policy**; they require a Government response and, for most items, further legislation. Treat the data-centre licensing and creator payment proposals as committee recommendations only, not settled policy, until the Government responds or a bill is tabled.
+
+([ABC News](https://www.abc.net.au/news/2026-11-24/labor-and-coalition-find-common-ground-on-ai/107422394); [Particle News](https://particle.news/story/parliamentary-committee-tables-46-recommendations-to-regulate-frontier-ai); [Bytes Europe](https://www.byteseu.com/2543390/); [ArtsHub](https://www.artshub.com.au/news/article/ai-inquiry-report-wins-cautious-welcome-from-screen-sector-but-music-industry-is-split-2881304/), all accessed 29 November 2026, via WebSearch synthesis — direct fetch of aph.gov.au blocked this cycle)
+
+<!-- TODO: Human-verify the final report's exact recommendations, page count and Senator Pocock's dissenting report against the Parliament of Australia tabled-document record once WebFetch access is restored. Recheck for the Government's response once published. -->
 
 ---
 
@@ -246,7 +256,7 @@ The ACCC published its own AI transparency statement in February 2026 and has fl
 | 24 September 2026 | Government discloses unauthorised AI-agent access to a Services Australia statistics portal (incident occurred 18 June 2026) |
 | 1 October 2026 | South Australian Royal Commission into Artificial Intelligence commences; final report due by 1 July 2027 |
 | **12 October 2026** | **Joint Select Committee sends early advice to the Prime Minister: risk-based framework, incident reporting, data sovereignty, AI literacy, procurement** |
-| **30 November 2026** | **Joint Select Committee full report due** |
+| **24 November 2026** | **Joint Select Committee tables final report: 46 recommendations ("Artificial Intelligence – the Australian way")** |
 | **10 December 2026** | **Privacy Act ADM obligations commence; DTA full compliance** |
 | **Early 2027** | **Australian Standards for AI legislation expected in Parliament** |
 
