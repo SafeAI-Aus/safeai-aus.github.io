@@ -4,7 +4,7 @@ title: "AI Grants & Funding for Australian Businesses"
 description: "Australian AI grants, funding programs and financial support for businesses adopting AI responsibly, including federal, state and industry opportunities."
 robots: "index, follow"
 keywords: "AI grants Australia, AI funding Australia, AI business grants, Australian AI funding, AI government grants, AI business support, AI investment Australia, AI startup funding"
-last-reviewed: "2026-10-08"
+last-reviewed: "2026-11-29"
 review-cycle: "quarterly"
 og_description: "Comprehensive guide to AI grants, funding programs and financial support for Australian businesses"
 og_type: "article"
@@ -17,7 +17,7 @@ og_type: "article"
 
 !!! info "Recent closures and upcoming rounds"
     - **CRC Program Round 27** Stage 1 closed 29 April 2026. **Stage 2 was open to invited applicants only and closed 17 September 2026**, with four applications progressing to that stage. Outcomes are expected in early 2027, with funding expected to start in July 2027.
-    - **CRC-P Round 19 (AI Accelerator stream, up to $20M)** closed 12 May 2026 at 5:00 PM AEST. Outcomes had not been announced as at 9 October 2026. business.gov.au says outcomes and funding are now expected slightly later than first indicated because of high application numbers.
+    - **CRC-P Round 19 (AI Accelerator stream, up to $20M)** closed 12 May 2026 at 5:00 PM AEST. Outcomes were announced **20 November 2026**: Minister for Industry and Innovation Tim Ayres reported **$81 million across 30 CRC Projects** for the round overall, including the **$20 million AI Accelerator stream**. The individual list of funded AI Accelerator projects has not yet been identified. ([business.gov.au](https://www.business.gov.au/crc-p); [industry.gov.au](https://www.industry.gov.au/news/ai-accelerator-round-drive-commercialisation-across-australia), accessed 29 November 2026, via WebSearch synthesis — direct fetch unavailable this cycle)
 
     The next dedicated AI-focused CRC opportunity (Round 28, ~$50M, announced 5 March 2026) is not expected to open for applications until 2027.
 
@@ -107,9 +107,11 @@ AI is reshaping industries across Australia. To support businesses in responsibl
 
 - Grants between **$100,000 and $3 million** for collaborative AI research projects, up to 3 years.
 - Round 19 included a dedicated **$20 million funding stream** for projects that develop or enhance AI systems. Grants of $100,000–$3 million, up to 3 years, with 50% co-contribution required.
-- **Status:** Round 19 **closed 12 May 2026** at 5:00 PM AEST. Outcomes had not been announced as at 9 October 2026; business.gov.au says outcomes and the start of funding are expected slightly later than first indicated because of high application numbers.
+- **Status:** Round 19 **closed 12 May 2026** at 5:00 PM AEST. **Outcomes announced 20 November 2026**: Minister for Industry and Innovation Tim Ayres reported $81 million across 30 CRC Projects for the round overall, including the $20 million AI Accelerator stream described above. The list of individual AI Accelerator recipients had not been identified as at 29 November 2026 ([business.gov.au](https://www.business.gov.au/crc-p); [industry.gov.au](https://www.industry.gov.au/news/ai-accelerator-round-drive-commercialisation-across-australia), accessed 29 November 2026).
 - CRC-P rounds have recently run twice a year. The next AI-focused opportunity is CRC Round 28 (a CRC Grants round, not CRC-P), expected to open in 2027.
 - ➡️ [CRC-P details](https://business.gov.au/grants-and-programs/cooperative-research-centres-projects-crcp-grants)
+
+<!-- TODO: Human-verify the $81M/30-project/$20M AI-stream figures against business.gov.au and the Minister's own media release directly — this cycle's figures rest on WebSearch synthesis only (WebFetch failed against all attempted domains); confirm and add the individual AI Accelerator recipient list once published. -->
 
 ### Cooperative Research Centres (CRC) Program — Round 27
 
@@ -263,7 +265,7 @@ AI is reshaping industries across Australia. To support businesses in responsibl
 | MRFF AI in Health | Federal Grant | ~$30m awarded | Healthcare AI research | 2026 round closed; check for future rounds |
 | CSIRO Next Gen Graduates | Federal Program | Varies | AI workforce development | Active |
 | CSIRO-NSF AI Collaboration | International Grant | $9.6m (2023) | Responsible AI research | No open round listed |
-| CRC-P Round 19 (AI Stream) | Federal Grant | $100k–$3m ($20m pool) | Collaborative AI research | Closed 12 May 2026; outcomes pending |
+| CRC-P Round 19 (AI Stream) | Federal Grant | $100k–$3m ($20m pool) | Collaborative AI research | Closed 12 May 2026; outcomes announced 20 Nov 2026 ($81m/30 projects) |
 | CRC Program Round 27 | Federal Grant | No set limit (matched funding) | Industry-research consortia | Stage 2 closed 17 Sep 2026; outcomes expected early 2027 |
 | AI Accelerator CRC | Federal (Future) | ~$50m | Dedicated AI CRC | Expected 2027 |
 | AWS Generative AI Accelerator | Corporate | Up to US$1m credits per startup | Generative AI startups | Annual intake; check AWS for dates |
