@@ -4,7 +4,7 @@ title: "Australian Standards for AI (proposed)"
 description: "Tracker for Australia's proposed national AI standards: what has been announced, what the Joint Select Committee recommends, who is in scope and what to do now."
 robots: "index, follow"
 keywords: "Australian Standards for AI, national AI standards Australia, AI legislation 2027, Joint Select Committee on Artificial Intelligence, Office of AI, AI regulation Australia, risk-based AI framework, data sovereignty Australia, AI incident reporting, sovereign AI register"
-last-reviewed: "2026-10-19"
+last-reviewed: "2026-11-29"
 review-cycle: "quarterly"
 og_title: "Australian Standards for AI (proposed): what is coming and who it affects"
 og_description: "A dated tracker of Australia's proposed national AI standards, from announcement to legislation"
@@ -16,10 +16,10 @@ og_type: "article"
 > **Purpose:** Track the national AI standards the Australian Government has said it will legislate, from announcement through to law
 > **Audience:** Executives, boards, risk, compliance and technology leaders | **Time:** 15-20 minutes
 
-!!! warning "Status as at 19 October 2026: announced, not legislated"
-    The Australian Government announced on **15 July 2026** that it will legislate **Australian Standards for AI**. National Cabinet endorsed mandatory data centre standards on **26 August 2026**. The federal **Joint Select Committee on Artificial Intelligence** sent early advice to the Prime Minister on **12 October 2026** and reports in full by **30 November 2026**. Legislation is expected in Parliament in **early 2027**.
+!!! warning "Status as at 29 November 2026: committee report tabled, not legislated"
+    The Australian Government announced on **15 July 2026** that it will legislate **Australian Standards for AI**. National Cabinet endorsed mandatory data centre standards on **26 August 2026**. The federal **Joint Select Committee on Artificial Intelligence** sent early advice to the Prime Minister on **12 October 2026** and tabled its 46-recommendation final report on **24 November 2026**. Legislation is expected in Parliament in **early 2027**.
 
-    No bill has been tabled. Nothing on this page is a current legal obligation. This page tracks proposals so that organisations can see the direction and prepare without over-reading it.
+    No bill has been tabled. The committee's report is a set of recommendations, not government policy. Nothing on this page is a current legal obligation. This page tracks proposals so that organisations can see the direction and prepare without over-reading it.
 
 This page brings together the separate announcements, inquiries and recommendations that are shaping Australia's first national AI standards. Detail and sources for each strand live on the linked pages. This page exists to answer one question: **what is coming, and will it apply to me?**
 
@@ -31,7 +31,7 @@ This page brings together the separate announcements, inquiries and recommendati
 |--------|-----|------------------------------|---------------------|
 | **Australian Standards for AI** | Prime Minister; Office of AI in the Department of the Prime Minister and Cabinet | Announcement of 15 July 2026 that the Government will legislate a national framework, starting with large data centres and AI training ([detail](ai-government-policy-frameworks.md#australian-standards-for-ai-and-office-of-ai-july-2026)) | Bills expected early 2027 |
 | **National Cabinet** | Commonwealth, states and territories | 26 August 2026 endorsement of mandatory national data centre standards covering energy, water, land use and skills; an AI infrastructure consultation that closed 9 October 2026 ([detail](ai-data-centres-compute-governance.md)) | Legislation through Commonwealth and state planning law, early 2027 |
-| **Joint Select Committee on Artificial Intelligence** | Bipartisan committee of both Houses of Parliament | Early advice to the Prime Minister on 12 October 2026 recommending a risk-based framework, incident reporting, data sovereignty rules, literacy and skills programs, and procurement reform ([detail](ai-government-policy-frameworks.md#early-advice-to-the-prime-minister-12-october-2026)) | Full report by 30 November 2026, expected to inform the bills |
+| **Joint Select Committee on Artificial Intelligence** | Bipartisan committee of both Houses of Parliament | Early advice to the Prime Minister on 12 October 2026, followed by a 46-recommendation final report tabled 24 November 2026 covering frontier AI safeguards, data centre licensing, a creator payment scheme and workforce protections ([detail](ai-government-policy-frameworks.md#final-report-tabled-24-november-2026)) | Recommendations await a Government response; expected to inform the bills |
 | **AI Safety Institute** | Department of Industry, Science and Resources | Testing of frontier models, first published research on multi-agent risk ([detail](ai-government-policy-frameworks.md#ai-safety-institute)) | Advisory role; the committee recommends more funding and a formal place in incident reporting |
 | **South Australian Royal Commission into AI** | SA Government | Commenced 1 October 2026 with terms of reference covering safeguards, SA regulation, simplifying rules for business, labour market and public services ([detail](../business-resources/state-territory-ai-resources.md)) | Final report by 1 July 2027; the first state-level regulatory review |
 | **Privacy Act reforms** | Attorney-General; Office of the Australian Information Commissioner | Automated decision-making transparency obligations legislated in 2024 ([detail](ai-australian-legislation.md)) | Commence **10 December 2026**. Already law, and the first fixed date most organisations will meet |
@@ -107,7 +107,7 @@ The [AI Readiness Checklist](../governance-templates/ai-readiness-checklist.md) 
 | 1 October 2026 | South Australian Royal Commission into AI commences | Inquiry |
 | 9 October 2026 | National Cabinet AI infrastructure consultation closes | Consultation |
 | **12 October 2026** | **Committee sends early advice to the Prime Minister** | Advice |
-| **30 November 2026** | **Committee full report due** | Pending |
+| **24 November 2026** | **Committee tables final report: 46 recommendations** | Report tabled — awaiting Government response |
 | **10 December 2026** | **Privacy Act automated decision-making transparency obligations commence** | Law |
 | **Early 2027** | **Australian Standards for AI legislation expected in Parliament** | Pending |
 | **1 July 2027** | **South Australian Royal Commission final report due** | Pending |
@@ -121,10 +121,11 @@ This page is updated as the proposals move. Each entry is dated so readers can s
 | Date | Change |
 |------|--------|
 | 19 October 2026 | Page created. Covers the July announcement, National Cabinet decision, Joint Select Committee early advice of 12 October 2026, SA Royal Commission commencement and Privacy Act commencement date. |
+| 29 November 2026 | Updated to record the Joint Select Committee's final report, tabled 24 November 2026 (46 recommendations). The scope table and timeline have not yet been revised against the report's full text, which has not been directly fetched — see the source confidence note below. |
 
 !!! note "Source confidence"
-    The 15 July announcement is taken from pm.gov.au and PM&C material. The 26 August National Cabinet outcome is corroborated across independent legal and press sources but not yet confirmed against the primary communique (see the [data centres page](ai-data-centres-compute-governance.md)). The committee's advice is summarised from the letter itself. The committee recommends minimum standards "where appropriate supported by legislation" and asks the Government to identify which elements need legislative effect, so not every measure listed here is proposed as law. Coverage of ordinary AI deployers is an open question (see the scope table). Press coverage by [ABC News](https://www.abc.net.au/news/2026-10-13/ai-inquiry-independent-safety-watchdogs/107258612) and [Capital Brief](https://www.capitalbrief.com/briefing/parliaments-ai-committee-writes-to-albanese-with-urgent-call-for-ai-safeguards-0a44e52f-e25b-47e1-8fb0-dccd24594765/) on 13 October 2026 corroborates the letter's existence and headline recommendations. The scope table is SafeAI-Aus's reading of the proposals and should be revisited when the committee's full report and any bill are published.
+    The 15 July announcement is taken from pm.gov.au and PM&C material. The 26 August National Cabinet outcome is corroborated across independent legal and press sources but not yet confirmed against the primary communique (see the [data centres page](ai-data-centres-compute-governance.md)). The committee's early advice is summarised from the letter itself. The committee's 24 November 2026 final report is summarised from WebSearch synthesis of news coverage only (medium-high confidence on the tabling date, recommendation count and broad themes; low confidence on precise recommendation text) — WebFetch has failed against aph.gov.au for nine consecutive research cycles, so no primary document has been read. The committee recommends minimum standards "where appropriate supported by legislation" and asks the Government to identify which elements need legislative effect, so not every measure listed here is proposed as law. Coverage of ordinary AI deployers is an open question (see the scope table). Press coverage by [ABC News](https://www.abc.net.au/news/2026-10-13/ai-inquiry-independent-safety-watchdogs/107258612) and [Capital Brief](https://www.capitalbrief.com/briefing/parliaments-ai-committee-writes-to-albanese-with-urgent-call-for-ai-safeguards-0a44e52f-e25b-47e1-8fb0-dccd24594765/) on 13 October 2026 corroborates the letter's existence and headline recommendations. The scope table is SafeAI-Aus's reading of the proposals and should be revisited when the committee's full report text and any bill are directly read.
 
-    <!-- TODO: Human-verify the stable aph.gov.au URL for the 12 October 2026 letter, and revise the scope table against the 30 November 2026 report and any exposure draft. -->
+    <!-- TODO: Human-verify the stable aph.gov.au URL for the 12 October 2026 letter and the 24 November 2026 final report, and revise the scope table against the report's full text and any exposure draft once WebFetch access is restored. -->
 
 (Sources: [Prime Minister of Australia](https://www.pm.gov.au/media/ai-australias-interests); [PM&C Office of AI](https://www.pmc.gov.au/domestic-policy/office-ai); [Parliament of Australia, Joint Select Committee on Artificial Intelligence](https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence); [SA Department of the Premier and Cabinet](https://www.dpc.sa.gov.au/news/royal-commission-into-artificial-intelligence-announced); [OAIC](https://www.oaic.gov.au/); accessed 19 October 2026)
