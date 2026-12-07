@@ -4,7 +4,7 @@ title: "International AI Legal Landscape (2026)"
 description: "Comprehensive overview of international AI regulations and legal frameworks that Australian businesses need to understand for global operations and compliance."
 robots: "index, follow"
 keywords: "international AI law, EU AI Act, US AI regulation, global AI compliance, AI legal landscape, Australian businesses abroad, AI regulation 2026"
-last-reviewed: "2026-10-08"
+last-reviewed: "2026-12-06"
 review-cycle: "quarterly"
 og_description: "Comprehensive overview of international AI regulations and legal frameworks for Australian businesses"
 og_type: "article"
@@ -65,13 +65,13 @@ Below is a practical snapshot of the US, Canada, EU, UK, Japan, South Korea, Sin
 
     - **High-risk AI standalone systems (Annex III):** new compliance deadline **2 December 2027** (deferred from 2 August 2026)
     - **High-risk AI embedded in regulated products (Annex I):** new compliance deadline **2 August 2028**
-    - **Article 50 transparency obligations:** generally apply from **2 August 2026**; providers of systems placed on the market before that date have until **2 December 2026** to meet the Article 50(2) marking and detection obligations. A second, related milestone: signatories to the EU's Transparency Code of Practice (finalised June 2026) must additionally stand up an interoperable watermark-detection mechanism by **2 February 2027**.
+    - **Article 50 transparency obligations:** generally apply from **2 August 2026**; the four-month extension for providers of systems placed on the market before that date to meet the Article 50(2) marking and detection obligations **ended 2 December 2026** — those systems are now subject to the Article 50(2) obligations the same as later-placed systems. Articles 50(1), 50(3) and 50(4) were unaffected by the extension and already applied. A second, related milestone: signatories to the EU's Transparency Code of Practice (finalised June 2026) must additionally stand up an interoperable watermark-detection mechanism by **2 February 2027**.
     - **New Article 5 prohibition:** AI systems generating non-consensual intimate imagery (NCII) and child sexual abuse material (CSAM), including "nudifier" tools — compliance required by **2 December 2026**
     - **AI regulatory sandboxes (national-level):** now **2 August 2027**
     - **Machinery Regulation:** moved to Annex I Section B — AI in machinery-regulated products falls primarily under the Machinery Regulation rather than direct AI Act high-risk requirements
     - **SME exemption** extended to small mid-cap companies (SMCs)
 
-    Australian businesses supplying AI into the EU should work to the dates now in force and distinguish the narrow Article 50(2) transition from the other Article 50 duties. (Updated: 23 August 2026; sources: [Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744); [European Commission Article 50 Q&A](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act))
+    Australian businesses supplying AI into the EU should work to the dates now in force and distinguish the now-lapsed Article 50(2) transition from the other Article 50 duties. (Updated: 6 December 2026; sources: [Regulation (EU) 2026/1744 (EUR-Lex)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744); [European Commission Article 50 Q&A](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act); [Usercentrics](https://usercentrics.com/knowledge-hub/eu-ai-act-high-risk-delay-article-50-transparency-consent/), accessed 6 December 2026; [CMS Law](https://cms.law/en/gbr/publication/digital-omnibus-on-ai-adjusted-timelines-and-transitional-provisions-explained), accessed 6 December 2026)
 
 !!! warning "What to Do"
     - ✅ Map any **EU-facing** AI systems to risk categories; identify if you're a **provider**, **deployer**, **importer** or **distributor**
