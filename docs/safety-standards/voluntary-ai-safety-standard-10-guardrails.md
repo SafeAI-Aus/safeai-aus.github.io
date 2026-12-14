@@ -4,7 +4,7 @@ title: "Voluntary AI Safety Standard (10 Guardrails)"
 description: "Australia's Voluntary AI Safety Standard explained through 10 practical guardrails for safer AI adoption and governance."
 robots: "index, follow"
 keywords: "Australian AI safety standard, AI guardrails, AI safety framework, voluntary AI standards, AI risk management, AI governance Australia, AI safety compliance, AI safety guardrails, Australian AI standards, AI safety best practices"
-last-reviewed: "2026-10-08"
+last-reviewed: "2026-12-13"
 review-cycle: "quarterly"
 og_description: "Comprehensive guide to Australia's Voluntary AI Safety Standard with 10 practical guardrails"
 og_type: "article"
@@ -170,6 +170,10 @@ As at 9 October 2026, Australia still has no general AI Act and VAISS remains vo
 The **National AI Plan** retains **existing technology-neutral laws and sector regulators** — including privacy, consumer law, financial services, safety and anti-discrimination frameworks — as the foundation for managing AI-related harms. The **Australian AI Safety Institute** is operating within the Department of Industry, Science and Resources to analyse AI capabilities, risks and harms and support regulators and agencies.
 
 In July 2026, the Government separately announced plans for **Australian Standards for AI**. Published material focuses on a proposed framework for large data centres and AI training, including future mandatory requirements for large AI data centres. On 26 August 2026 National Cabinet agreed to develop mandatory standards for large data centres, and the Commonwealth intends to legislate the AI standards in early 2027. The final scope, duties and commencement arrangements remain subject to design and legislation.
+
+On 10 November 2026, the Government announced a further, related but distinct mandatory track: following its acceptance of all 18 recommendations of the Rapid Review into a Medicare-system AI incident, it said it will legislate mandatory "AI Standards" for **frontier AI developers**, reportedly including a new dedicated AI safety regulator, mandatory incident reporting and a requirement to publish safety and security frameworks. No bill has been introduced and reporting is inconsistent on timing (2026 or 2027). See [Current Legal Landscape for AI in Australia](ai-australian-legislation.md#upcoming-legislative-reforms) for detail. Like the data-centre standards above, this remains a legislative proposal, not current law.
+
+<!-- TODO: The 10 November 2026 AI Standards/frontier-AI announcement rests on WebSearch synthesis only — WebFetch failed against all sources this cycle. Human-verify directly against pm.gov.au and minister.defence.gov.au, and confirm timing (2026 or 2027) once more detail is published. -->
 
 The 2024 consultation on mandatory guardrails for high-risk AI remains useful policy history, but its proposed guardrails and definition of high-risk AI are **not current legal requirements**.
 
