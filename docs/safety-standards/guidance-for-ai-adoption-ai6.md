@@ -4,7 +4,7 @@ title: "Guidance for AI Adoption (AI6)"
 description: "How Australian organisations can apply the National AI Centre's six practices for responsible AI governance and adoption."
 robots: "index, follow"
 keywords: "AI6 guidance Australia, Guidance for AI Adoption, AI essential practices, AI governance Australia, National AI Centre guidance, NAIC AI6, responsible AI adoption, AI6 vs VAISS, voluntary AI safety standard update, AI governance framework Australia"
-last-reviewed: "2026-10-08"
+last-reviewed: "2026-12-13"
 review-cycle: "quarterly"
 og_description: "How Australian organisations can implement the National AI Centre's updated guidance for responsible AI governance and adoption"
 og_type: "article"
@@ -18,12 +18,12 @@ og_type: "article"
 !!! info "Status"
     Federal government guidance published on 21 October 2025. It is the current general, non-binding guidance for responsible AI adoption in Australia.
 
-!!! warning "Australian Standards for AI: update, October 2026"
-    On **15 July 2026**, the Government announced plans to legislate a framework for large data centres and AI training, including future mandatory requirements for large AI data centres. A new **Office of AI** has been established within PM&C to coordinate its design. On **26 August 2026**, National Cabinet agreed to develop nationally consistent mandatory standards for large data centres, and the Commonwealth said it intends to legislate the AI standards in **early 2027**, including conditions for AI training. A public consultation paper took submissions until 9 October 2026. Media reports say the legislation may also require AI companies to report serious AI incidents to the affected organisation and the Australian Signals Directorate. These are proposals, not law.
+!!! warning "Australian Standards for AI: update, November 2026"
+    On **15 July 2026**, the Government announced plans to legislate a framework for large data centres and AI training, including future mandatory requirements for large AI data centres. A new **Office of AI** has been established within PM&C to coordinate its design. On **26 August 2026**, National Cabinet agreed to develop nationally consistent mandatory standards for large data centres, and the Commonwealth said it intends to legislate the AI standards in **early 2027**, including conditions for AI training. A public consultation paper took submissions until 9 October 2026. Media reports say the legislation may also require AI companies to report serious AI incidents to the affected organisation and the Australian Signals Directorate. On **10 November 2026**, the Government separately announced it had accepted all 18 recommendations of a Rapid Review into a Medicare-system AI incident and would legislate mandatory "AI Standards" for **frontier AI developers**, reportedly including a dedicated AI safety regulator and mandatory incident reporting; timing is unconfirmed and no bill has been introduced (see [Current Legal Landscape for AI in Australia](ai-australian-legislation.md#upcoming-legislative-reforms) for detail). These are all proposals, not law.
 
-    The announcement does not withdraw or make AI6 mandatory. Organisations can continue using AI6 as current non-binding guidance while complying with existing law. ([Prime Minister of Australia](https://www.pm.gov.au/media/ai-australias-interests); [PM&C Office of AI](https://www.pmc.gov.au/domestic-policy/office-ai), accessed 22 July 2026)
+    None of this withdraws or makes AI6 mandatory. Organisations can continue using AI6 as current non-binding guidance while complying with existing law. ([Prime Minister of Australia](https://www.pm.gov.au/media/ai-australias-interests); [PM&C Office of AI](https://www.pmc.gov.au/domestic-policy/office-ai), accessed 22 July 2026; [Prime Minister of Australia – AI Standards](https://www.pm.gov.au/media/new-australian-ai-safety-and-security-protections), accessed 13 December 2026)
 
-<!-- TODO: National Cabinet outcome checked against the communique (https://www.pm.gov.au/media/meeting-national-cabinet-26-august-26) on 9 October 2026. Still to check: the PM&C consultation paper (pmc.gov.au blocks automated checks), the reported incident-reporting requirement (ABC News, 29 September 2026) and any bill introduced after 9 October 2026. -->
+<!-- TODO: National Cabinet outcome checked against the communique (https://www.pm.gov.au/media/meeting-national-cabinet-26-august-26) on 9 October 2026. Still to check: the PM&C consultation paper (pmc.gov.au blocks automated checks), the reported incident-reporting requirement (ABC News, 29 September 2026) and any bill introduced after 9 October 2026. The 10 November 2026 AI Standards/frontier-AI announcement rests on WebSearch synthesis only — WebFetch failed against pm.gov.au this cycle (eleventh consecutive cycle of failure). Human-verify directly against pm.gov.au and confirm timing (2026 or 2027) once more detail is published. -->
 
 ## What is the Guidance for AI Adoption?
 
